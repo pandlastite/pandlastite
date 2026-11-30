@@ -1,4 +1,4 @@
-# 你好，我是 Fenfei
+# 你好，我是 wuhugege
 
 我在做一个很小但很实用的 macOS 菜单栏工具 **RemoteTalk**，把 Chromecast 语音遥控器映射成键盘快捷键，配合微信输入法的按住说话使用。
 
